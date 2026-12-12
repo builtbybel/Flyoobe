@@ -2,7 +2,7 @@
 
 I keep the complete optional Setup Actions feature in this folder. The rest of Flyoobe only talks to `SetupActionService`; package parsing, imports, and PowerShell details stay in here.
 
-The public guide for users and action authors lives in [`docs/setup-actions.md`](../../docs/setup-actions.md). If I change the format, that guide should change with the code.
+The public guide for users and action authors lives in [`docs/setup-actions.md`](../../../docs/setup-actions.md). If I change the format, that guide should change with the code.
 
 ## What belongs where
 
